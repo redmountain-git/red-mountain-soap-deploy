@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T02:32:47.871Z",
-  "businessSourceSha": "57de3cfa3e5a7df31238a2d530c81669eff239a0",
+  "generatedAt": "2026-12-15T03:15:29.691Z",
+  "businessSourceSha": "3385e98f4fc07ba754d4bb84a30df9bb7bbabcf5",
   "calculator": {
     "version": "0.1.1",
     "artifact": "red-mountain-soap-calculator-v0.1.1.tar.gz",
@@ -18,5 +18,5 @@
     "artifact": "soap-suite-browser-v0.1.0.tar.gz",
     "sha256": "5dae727ed44a9310795e38e464796001d53f132d54802027ebe685bf73f2c894"
   },
-  "websiteSha256": "8a555fae0c8ef98796a89743ab8b6253ff8f4b85213dcce7daaa2c4c1d27a47c"
+  "websiteSha256": "e205682e5c40db5c3226697a9859284eb2da89366ac8cd257a324204c95528cb"
 }
